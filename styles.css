@@ -1,15 +1,24 @@
 .reveal {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
   font-weight: 600;
   color: #1a1a2e;
 }
 
-.reveal h1 { font-size: 2.5em; }
-.reveal h2 { font-size: 1.8em; }
-.reveal h3 { font-size: 1.4em; }
+.reveal h1 {
+  font-size: 2.5em;
+}
+.reveal h2 {
+  font-size: 1.8em;
+}
+.reveal h3 {
+  font-size: 1.4em;
+}
 
 /* Title Slide */
 .title-slide h1 {

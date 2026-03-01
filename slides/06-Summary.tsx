@@ -1,7 +1,7 @@
-import { Slide } from '../Slide';
+import { Slide } from '../Slide'
 
 interface SummarySlideProps {
-  isNested?: boolean;
+  isNested?: boolean
 }
 
 function SummarySlide({ isNested }: SummarySlideProps) {
@@ -28,12 +28,12 @@ function SummarySlide({ isNested }: SummarySlideProps) {
         </p>
       </section>
     </Slide>
-  );
+  )
 }
 
 // Default export renders component in isolation for preview
 export default function SummarySlidePreview() {
-  return <SummarySlide />;
+  return <SummarySlide />
 }
 
-export { SummarySlide };
+export { SummarySlide }

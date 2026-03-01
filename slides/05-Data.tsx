@@ -1,7 +1,7 @@
-import { Slide } from '../Slide';
+import { Slide } from '../Slide'
 
 interface DataSlideProps {
-  isNested?: boolean;
+  isNested?: boolean
 }
 
 function DataSlide({ isNested }: DataSlideProps) {
@@ -10,7 +10,7 @@ function DataSlide({ isNested }: DataSlideProps) {
     { label: 'Customers', value: '12,500', change: '+18%' },
     { label: 'NPS Score', value: '72', change: '+8' },
     { label: 'Retention', value: '94%', change: '+3%' },
-  ];
+  ]
 
   return (
     <Slide isNested={isNested}>
@@ -27,12 +27,12 @@ function DataSlide({ isNested }: DataSlideProps) {
         </div>
       </section>
     </Slide>
-  );
+  )
 }
 
 // Default export renders component in isolation for preview
 export default function DataSlidePreview() {
-  return <DataSlide />;
+  return <DataSlide />
 }
 
-export { DataSlide };
+export { DataSlide }

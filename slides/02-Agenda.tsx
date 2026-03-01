@@ -1,8 +1,8 @@
-import { Slide } from '../Slide';
+import { Slide } from '../Slide'
 
 interface AgendaSlideProps {
-  isNested?: boolean;
-  items?: string[];
+  isNested?: boolean
+  items?: string[]
 }
 
 const defaultItems = [
@@ -11,7 +11,7 @@ const defaultItems = [
   'Key Achievements',
   'Challenges & Solutions',
   'Q1 Strategy & Goals',
-];
+]
 
 function AgendaSlide({ isNested, items = defaultItems }: AgendaSlideProps) {
   return (
@@ -20,17 +20,19 @@ function AgendaSlide({ isNested, items = defaultItems }: AgendaSlideProps) {
         <h2>Agenda</h2>
         <ol className="agenda-list">
           {items.map((item, index) => (
-            <li key={index} className="fragment fade-up">{item}</li>
+            <li key={index} className="fragment fade-up">
+              {item}
+            </li>
           ))}
         </ol>
       </section>
     </Slide>
-  );
+  )
 }
 
 // Default export renders component in isolation for preview
 export default function AgendaSlidePreview() {
-  return <AgendaSlide />;
+  return <AgendaSlide />
 }
 
-export { AgendaSlide };
+export { AgendaSlide }

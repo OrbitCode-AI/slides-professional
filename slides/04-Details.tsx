@@ -1,7 +1,7 @@
-import { Slide } from '../Slide';
+import { Slide } from '../Slide'
 
 interface DetailsSlideProps {
-  isNested?: boolean;
+  isNested?: boolean
 }
 
 function DetailsSlide({ isNested }: DetailsSlideProps) {
@@ -31,12 +31,12 @@ function DetailsSlide({ isNested }: DetailsSlideProps) {
         </section>
       </section>
     </Slide>
-  );
+  )
 }
 
 // Default export renders component in isolation for preview
 export default function DetailsSlidePreview() {
-  return <DetailsSlide />;
+  return <DetailsSlide />
 }
 
-export { DetailsSlide };
+export { DetailsSlide }

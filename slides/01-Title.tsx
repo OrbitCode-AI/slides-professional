@@ -1,11 +1,11 @@
-import { Slide } from '../Slide';
+import { Slide } from '../Slide'
 
 interface TitleSlideProps {
-  isNested?: boolean;
-  title?: string;
-  subtitle?: string;
-  author?: string;
-  date?: string;
+  isNested?: boolean
+  title?: string
+  subtitle?: string
+  author?: string
+  date?: string
 }
 
 function TitleSlide({
@@ -24,12 +24,12 @@ function TitleSlide({
         <p className="date">{date}</p>
       </section>
     </Slide>
-  );
+  )
 }
 
 // Default export renders component in isolation for preview
 export default function TitleSlidePreview() {
-  return <TitleSlide />;
+  return <TitleSlide />
 }
 
-export { TitleSlide };
+export { TitleSlide }
